@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Aowen0915.github.io",
+    "section": "",
+    "text": "This section verifies that PySpark is correctly installed and running inside the EC2 virtual environment.\nfrom pyspark.sql import SparkSession\nspark = SparkSession.builder\n.master(“local[*]”)\n.appName(“quarto-pyspark-check”)\n.getOrCreate()\ndf = spark.createDataFrame( [(1, “A”), (2, “B”), (3, “C”)], [“id”, “label”] )\ndf.show() ."
+  },
+  {
+    "objectID": "index.html#pyspark-environment-check",
+    "href": "index.html#pyspark-environment-check",
+    "title": "Aowen0915.github.io",
+    "section": "",
+    "text": "This section verifies that PySpark is correctly installed and running inside the EC2 virtual environment.\nfrom pyspark.sql import SparkSession\nspark = SparkSession.builder\n.master(“local[*]”)\n.appName(“quarto-pyspark-check”)\n.getOrCreate()\ndf = spark.createDataFrame( [(1, “A”), (2, “B”), (3, “C”)], [“id”, “label”] )\ndf.show() ."
+  }
+]

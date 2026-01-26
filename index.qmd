@@ -1,0 +1,24 @@
+---
+title: "Aowen0915.github.io"
+---
+
+## PySpark Environment Check
+
+This section verifies that PySpark is correctly installed and running
+inside the EC2 virtual environment.
+
+```{python}
+from pyspark.sql import SparkSession
+
+spark = SparkSession.builder \
+    .master("local[*]") \
+    .appName("quarto-pyspark-check") \
+    .getOrCreate()
+
+df = spark.createDataFrame(
+    [(1, "A"), (2, "B"), (3, "C")],
+    ["id", "label"]
+)
+
+df.show()
+.
